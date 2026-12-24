@@ -1,0 +1,51 @@
+:root{--red:#8f0b0b;--ink:#1f2124;--soft:#5b6067;--line:#dedfe2;--tint:#f8f4f2}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);background:#fff;font:17px/1.65 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--red);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #e0a030;outline-offset:2px}
+header{background:var(--red);color:#fff}
+.bar{max-width:1120px;margin:auto;padding:14px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 28px}
+.brand{color:#fff;text-decoration:none;font-size:21px;font-weight:600}
+nav{display:flex;flex-wrap:wrap;gap:2px 20px}
+nav a{color:#fff;text-decoration:none;font-size:16px;padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{border-color:#fff}
+nav a[aria-current]{font-weight:600}
+main{max-width:1120px;margin:auto;padding:44px 24px 64px}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:600;line-height:1.25;text-wrap:balance}
+h1{font-size:36px;margin:0 0 8px}
+h2{font-size:25px;color:var(--red);margin:48px 0 14px}
+h3{font-size:19px;line-height:1.4;margin:0 0 6px}
+p{margin:0 0 14px;max-width:74ch}
+ul{padding-left:20px;margin:0 0 14px;max-width:76ch}
+li{margin-bottom:6px}
+.soft{color:var(--soft)}
+.lead{color:var(--soft);font-size:18px;margin-bottom:28px}
+.intro{display:grid;grid-template-columns:270px 1fr;gap:44px;align-items:start}
+.intro img{width:100%;height:auto;display:block;border-radius:4px}
+.role{font-size:19px;color:var(--soft);margin-bottom:20px}
+.links{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:20px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.row{display:grid;grid-template-columns:150px 1fr;gap:4px 28px;padding:18px 0;border-top:1px solid var(--line)}
+.row p{margin:0}.row p+p,.row ul{margin-top:6px;margin-bottom:0}
+.when{color:var(--soft);font-variant-numeric:tabular-nums}
+.pubs{list-style:none;padding:0;max-width:none}
+.pubs li{padding:16px 0;margin:0;border-top:1px solid var(--line)}
+.pubs p{margin:0;max-width:88ch}
+.t{font-weight:600}
+.project{padding:28px 0;border-top:1px solid var(--line)}
+.project h2{margin-top:0}
+.dia{overflow-x:auto;margin:20px 0}.dia img{display:block;width:100%;min-width:680px;height:auto}
+.num{display:block;font:600 15px/1.4 "Segoe UI",Roboto,Arial,sans-serif;color:var(--soft);margin-bottom:4px}
+.collab{background:var(--tint);padding:24px 28px;margin:44px 0 0}.collab h2{margin-top:0}.collab p:last-child{margin:0}
+.fund{font-size:15px;color:var(--soft)}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:15px}
+footer div{max-width:1120px;margin:auto;padding:20px 24px}
+@media(max-width:760px){
+ body{font-size:16px}main{padding-top:28px}h1{font-size:30px}
+ .intro,.two{grid-template-columns:1fr;gap:24px}.two{gap:0}
+ .intro img{max-width:210px}.row{grid-template-columns:1fr}
+ nav{gap:0 16px}nav a{font-size:15px;padding:8px 0}
+}
+@media print{header nav,footer{display:none}header{background:none;color:#000}.brand{color:#000}main{padding:0}body{font-size:11pt}.row,.pubs li{break-inside:avoid}}
